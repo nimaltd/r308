@@ -22,7 +22,7 @@ call with its new one, under "Coming from version 1".
 - The time to wait for a finger is an argument, in milliseconds or for ever.
 - The power switch and the touch pin are the application's.
 - Nothing to call from the UART's interrupt.
-- The repository is called fingerprint-r308. It was FingerPrint, and the old address
+- The repository is called r308. It was FingerPrint, and the old address
   leads to it.
 - The licence is Apache 2.0.
 

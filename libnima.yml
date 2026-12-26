@@ -8,7 +8,7 @@ name: r308
 version: 2.0.0
 version_header: src/r308_version.h
 description: R308 and R307 fingerprint modules on a UART, to identify, verify and enroll fingers, on the STM32 HAL
-repository: https://github.com/nimaltd/fingerprint-r308
+repository: https://github.com/nimaltd/r308
 license: Apache-2.0
 
 # The projects it is installed into: STM32, made by CubeMX.
